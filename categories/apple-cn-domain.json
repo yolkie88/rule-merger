@@ -2,6 +2,38 @@
   "version": 4,
   "rules": [
     {
+      "domain": [
+        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+        "api.smoot.apple.cn",
+        "gs-loc-cn.apple.com",
+        "appleintelligencefeedback.care.apple.com",
+        "amp-api.podcasts.apple.com",
+        "cdn-cn.apple-mapkit.com",
+        "certs-lb.apple.com.akadns.net",
+        "cl2-cdn.origin-apple.com.akadns.net",
+        "communities.apple.com",
+        "configuration.ls.apple.com",
+        "crl-lb.apple.com.akadns.net",
+        "discussionschinese.apple.com",
+        "fides-pol.apple.com",
+        "gspe12-cn-ssl.ls.apple.com",
+        "gspe85-cn-ssl.ls.apple.com",
+        "init.gc-lb.apple.com.akadns.net",
+        "init.gc.apple.com",
+        "maps.apple.com",
+        "podcasts.apple.com",
+        "s1.mzstatic.com",
+        "s2.mzstatic.com",
+        "s3.mzstatic.com",
+        "s4.mzstatic.com",
+        "s5.mzstatic.com",
+        "sh-pod1-smp-device.apple.com",
+        "sh-pod3-smp-device.apple.com",
+        "tj-pod2-smp-device.apple.com",
+        "tj-pod3-smp-device.apple.com"
+      ]
+    },
+    {
       "domain_suffix": [
         "me.com",
         "apple.co",
@@ -258,37 +290,6 @@
         "findmydevice-user-agent",
         "CoreLocationAgent",
         "WeatherWidget"
-      ]
-    },
-    {
-      "domain": [
-        "api.smoot.apple.cn",
-        "gs-loc-cn.apple.com",
-        "appleintelligencefeedback.care.apple.com",
-        "amp-api.podcasts.apple.com",
-        "cdn-cn.apple-mapkit.com",
-        "certs-lb.apple.com.akadns.net",
-        "cl2-cdn.origin-apple.com.akadns.net",
-        "communities.apple.com",
-        "configuration.ls.apple.com",
-        "crl-lb.apple.com.akadns.net",
-        "discussionschinese.apple.com",
-        "fides-pol.apple.com",
-        "gspe12-cn-ssl.ls.apple.com",
-        "gspe85-cn-ssl.ls.apple.com",
-        "init.gc-lb.apple.com.akadns.net",
-        "init.gc.apple.com",
-        "maps.apple.com",
-        "podcasts.apple.com",
-        "s1.mzstatic.com",
-        "s2.mzstatic.com",
-        "s3.mzstatic.com",
-        "s4.mzstatic.com",
-        "s5.mzstatic.com",
-        "sh-pod1-smp-device.apple.com",
-        "sh-pod3-smp-device.apple.com",
-        "tj-pod2-smp-device.apple.com",
-        "tj-pod3-smp-device.apple.com"
       ]
     }
   ]

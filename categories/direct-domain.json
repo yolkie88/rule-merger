@@ -2,6 +2,29 @@
   "version": 4,
   "rules": [
     {
+      "domain": [
+        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+        "unifi",
+        "pi.hole",
+        "aterm.me",
+        "ntt.setup",
+        "127.skk.moe",
+        "homerouter.cpe",
+        "mobile.hotspot",
+        "router.asus.com",
+        "captive.apple.com",
+        "local.adguard.org",
+        "repeater.asus.com",
+        "console.gl-inet.com",
+        "hotspot.cslwifi.com",
+        "public.localsend.org",
+        "injections.adguard.org",
+        "mirrorlist.cdn.skk.moe",
+        "instant.arubanetworks.com",
+        "setmeup.arubanetworks.com"
+      ]
+    },
+    {
       "domain_suffix": [
         "lan",
         "m2m",
@@ -158,28 +181,6 @@
         "blackwell-synergy.com",
         "lcdn-locator.apple.com",
         "classix-unlimited.co.uk"
-      ]
-    },
-    {
-      "domain": [
-        "unifi",
-        "pi.hole",
-        "aterm.me",
-        "ntt.setup",
-        "127.skk.moe",
-        "homerouter.cpe",
-        "mobile.hotspot",
-        "router.asus.com",
-        "captive.apple.com",
-        "local.adguard.org",
-        "repeater.asus.com",
-        "console.gl-inet.com",
-        "hotspot.cslwifi.com",
-        "public.localsend.org",
-        "injections.adguard.org",
-        "mirrorlist.cdn.skk.moe",
-        "instant.arubanetworks.com",
-        "setmeup.arubanetworks.com"
       ]
     },
     {
