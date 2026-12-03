@@ -84,9 +84,11 @@ payload:
 - DOMAIN,servd-anthropic-website.b-cdn.net
 - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 - DOMAIN-SUFFIX,agentclientprotocol.com
+- DOMAIN-SUFFIX,ai.meta.com
 - DOMAIN-SUFFIX,ai.studio
 - DOMAIN-SUFFIX,aicode.googleapis.com
 - DOMAIN-SUFFIX,aida.googleapis.com
+- DOMAIN-SUFFIX,aidemos.meta.com
 - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 - DOMAIN-SUFFIX,ant.dev
 - DOMAIN-SUFFIX,anthropic.team
@@ -177,6 +179,7 @@ payload:
 - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
 - DOMAIN-SUFFIX,langchain.com
 - DOMAIN-SUFFIX,liveperson.net
+- DOMAIN-SUFFIX,llama.com
 - DOMAIN-SUFFIX,lmstudio.ai
 - DOMAIN-SUFFIX,lovart.ai
 - DOMAIN-SUFFIX,lpsnmedia.net
@@ -214,6 +217,7 @@ payload:
 - DOMAIN-SUFFIX,pplx.ai
 - DOMAIN-SUFFIX,qoder.com
 - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+- DOMAIN-SUFFIX,sider.ai
 - DOMAIN-SUFFIX,spicywriter.com
 - DOMAIN-SUFFIX,stitch.withgoogle.com
 - DOMAIN-SUFFIX,syntx.ai
@@ -224,6 +228,7 @@ payload:
 - DOMAIN-SUFFIX,tripo3d.ai
 - DOMAIN-SUFFIX,turn.livekit.cloud
 - DOMAIN-SUFFIX,typesafe.ai
+- DOMAIN-SUFFIX,vibes.ai
 - DOMAIN-SUFFIX,windsurf.build
 - DOMAIN-SUFFIX,windsurf.com
 - DOMAIN-SUFFIX,youmind.ai
@@ -1529,7 +1534,6 @@ payload:
 - DOMAIN-SUFFIX,dcard.tw
 - DOMAIN-SUFFIX,xfxssr.me
 - DOMAIN-SUFFIX,xfinity.com
-- DOMAIN-SUFFIX,ddex.io
 - DOMAIN-SUFFIX,deadhouse.org
 - DOMAIN-SUFFIX,deadline.com
 - DOMAIN-SUFFIX,debug.com
@@ -2591,6 +2595,7 @@ payload:
 - DOMAIN-SUFFIX,imkev.com
 - DOMAIN-SUFFIX,imlive.co
 - DOMAIN-SUFFIX,improd.works
+- DOMAIN-SUFFIX,incloak.com
 - DOMAIN-SUFFIX,incredibox.fr
 - DOMAIN-SUFFIX,wainao.me
 - DOMAIN-SUFFIX,india.com
@@ -3262,7 +3267,6 @@ payload:
 - DOMAIN-SUFFIX,nuuvem.com
 - DOMAIN-SUFFIX,nvdst.com
 - DOMAIN-SUFFIX,nvtongzhisheng.org
-- DOMAIN-SUFFIX,nyaa.eu
 - DOMAIN-SUFFIX,nyaa.si
 - DOMAIN-SUFFIX,nybooks.com
 - DOMAIN-SUFFIX,nypost.com
@@ -3316,6 +3320,7 @@ payload:
 - DOMAIN-SUFFIX,vegasred.com
 - DOMAIN-SUFFIX,onejav.com
 - DOMAIN-SUFFIX,onevps.com
+- DOMAIN-SUFFIX,onion.city
 - DOMAIN-SUFFIX,onion.ly
 - DOMAIN-SUFFIX,veed.io
 - DOMAIN-SUFFIX,onlineyoutube.com
