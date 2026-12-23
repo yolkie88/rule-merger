@@ -107,6 +107,28 @@ class RuleTests(unittest.TestCase):
         self.assertEqual(rule.kind, "domain_regex")
         self.assertEqual(rule.value, r"^(?:.*\.)?countly\-$")
 
+    def test_clash_dns_fake_ip_filter_yaml_is_parsed_as_domain_rules(self) -> None:
+        rules = parse_payload(
+            "dns:\n"
+            "  fake-ip-filter:\n"
+            "    - +.lan\n"
+            "    - local.adguard.org\n"
+            '    - "*.srv.nintendo.net"\n'
+            "    - stun.*\n",
+            "yaml",
+            "domain",
+        )
+
+        self.assertEqual(
+            [(rule.kind, rule.value) for rule in rules],
+            [
+                ("domain_suffix", "lan"),
+                ("domain", "local.adguard.org"),
+                ("domain_wildcard", "*.srv.nintendo.net"),
+                ("domain_wildcard", "stun.*"),
+            ],
+        )
+
     def test_logical_sing_box_rule_is_rejected_without_semantic_loss(self) -> None:
         with self.assertRaisesRegex(RuleError, "AND/OR semantics"):
             parse_payload(

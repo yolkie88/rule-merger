@@ -85,6 +85,9 @@ def _extract_values(payload: Any, label: str) -> list[Any]:
         for key in ("payload", "rules", "items"):
             if isinstance(payload.get(key), list):
                 return payload[key]
+        dns = payload.get("dns")
+        if isinstance(dns, dict) and isinstance(dns.get("fake-ip-filter"), list):
+            return dns["fake-ip-filter"]
         raise RuleError(f"{label} payload must contain a list under payload")
     if isinstance(payload, list):
         return payload
