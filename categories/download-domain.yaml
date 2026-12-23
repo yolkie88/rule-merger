@@ -1,5 +1,4 @@
 payload:
-- DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 - DOMAIN-SUFFIX,gcr.io
 - DOMAIN,ghp.ci
 - DOMAIN-SUFFIX,k8s.io
@@ -368,6 +367,7 @@ payload:
 - DOMAIN-SUFFIX,dyn.riotcdn.net
 - DOMAIN-SUFFIX,edge.kernel.org
 - DOMAIN,fdisk.5play.app
+- DOMAIN,files.vmpal.com
 - DOMAIN-SUFFIX,finkmirrors.net
 - DOMAIN,fr2.rpmfind.net
 - DOMAIN,ftp.corbina.net
@@ -1970,12 +1970,12 @@ payload:
 - DOMAIN-SUFFIX,s3-accesspoint-fips.dualstack.ca-central-1.amazonaws.com
 - DOMAIN-SUFFIX,s3-accesspoint-fips.dualstack.us-gov-east-1.amazonaws.com
 - DOMAIN-SUFFIX,s3-accesspoint-fips.dualstack.us-gov-west-1.amazonaws.com
-- DOMAIN-WILDCARD,download*.mediafire.com
-- DOMAIN-WILDCARD,ftp.??.debian.org
-- DOMAIN-WILDCARD,ftp.??.freebsd.org
-- DOMAIN-WILDCARD,s3.*.backblazeb2.com
 - DOMAIN-WILDCARD,*.s3.*.backblazeb2.com
 - DOMAIN-WILDCARD,cdn-*.comaps.app
 - DOMAIN-WILDCARD,cdn-*.comaps.tech
 - DOMAIN-WILDCARD,cdn-*.organicmaps.app
 - DOMAIN-WILDCARD,dl-*.mypikpak.com
+- DOMAIN-WILDCARD,download*.mediafire.com
+- DOMAIN-WILDCARD,ftp.??.debian.org
+- DOMAIN-WILDCARD,ftp.??.freebsd.org
+- DOMAIN-WILDCARD,s3.*.backblazeb2.com

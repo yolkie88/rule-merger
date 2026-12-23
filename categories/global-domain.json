@@ -2,18 +2,6 @@
   "version": 4,
   "rules": [
     {
-      "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-        "help.ubnt.com",
-        "wego.here.com",
-        "ccmdl.adobe.com",
-        "store.ui.com.cn",
-        "ees.elsevier.com",
-        "news.ycombinator.com",
-        "community.oneplus.com"
-      ]
-    },
-    {
       "domain_suffix": [
         "ac",
         "ai",
@@ -1279,16 +1267,27 @@
       ]
     },
     {
+      "domain": [
+        "help.ubnt.com",
+        "wego.here.com",
+        "ccmdl.adobe.com",
+        "store.ui.com.cn",
+        "ees.elsevier.com",
+        "news.ycombinator.com",
+        "community.oneplus.com"
+      ]
+    },
+    {
       "domain_keyword": [
-        "google",
         "blogspot",
-        "facebook",
-        "whatsapp",
-        "discord",
-        "sci-hub",
         "browserleaks",
+        "discord",
         "dropbox",
-        "pinterest"
+        "facebook",
+        "google",
+        "pinterest",
+        "sci-hub",
+        "whatsapp"
       ]
     }
   ]
