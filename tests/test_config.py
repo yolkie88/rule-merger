@@ -189,8 +189,23 @@ profiles: {}
                     "baseline_at_least": 236697,
                     "current_at_least": 100000,
                 },
+                "categories/cn-ip": {
+                    "baseline_at_least": 13023,
+                    "current_at_least": 5000,
+                },
+                "profiles/default/direct-ip": {
+                    "baseline_at_least": 13051,
+                    "current_at_least": 5000,
+                },
             },
         )
+        fake_ip = config.sources["skk_fake_ip_filter"]
+        self.assertEqual(
+            fake_ip.url,
+            "https://ruleset.skk.moe/Internal/clash_fake_ip_filter.yaml",
+        )
+        self.assertEqual(fake_ip.format, "yaml")
+        self.assertEqual(fake_ip.behavior, "domain")
         self.assertIn("local_ai_general", config.categories["ai-domain"].sources)
 
         coding = yaml.safe_load(

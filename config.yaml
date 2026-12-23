@@ -43,7 +43,7 @@ sources:
   skk_stream_ip: {type: http, url: 'https://ruleset.skk.moe/Clash/ip/stream.txt', format: text, behavior: classical, redistributable: true}
   skk_telegram_ip: {type: http, url: 'https://ruleset.skk.moe/Clash/ip/telegram.txt', format: text, behavior: classical, redistributable: true}
   skk_cdn_ip: {type: http, url: 'https://ruleset.skk.moe/Clash/ip/cdn.txt', format: text, behavior: classical, redistributable: true}
-  skk_fake_ip_filter: {type: http, url: 'https://ruleset.skk.moe/Clash/domainset/clash_fake_ip_filter.txt', format: text, behavior: domain, redistributable: true}
+  skk_fake_ip_filter: {type: http, url: 'https://ruleset.skk.moe/Internal/clash_fake_ip_filter.yaml', format: yaml, behavior: domain, redistributable: true}
 categories:
   private-domain:
     family: domain
@@ -181,6 +181,12 @@ quality:
   reviewed_drops:
     categories/reject-domain: {baseline_at_least: 236697, current_at_least: 100000}
     profiles/default/reject-domain: {baseline_at_least: 236697, current_at_least: 100000}
+    # Reviewed 2026-12-23: MetaCubeX/Loyalsoldier geoip_cn fell from 9,735 to
+    # 5,427 rules. cn-ip went from 13,023 to 5,834 and direct-ip from 13,051
+    # to 5,862. The allowance matches only while the published baseline is
+    # still that pre-reset count.
+    categories/cn-ip: {baseline_at_least: 13023, current_at_least: 5000}
+    profiles/default/direct-ip: {baseline_at_least: 13051, current_at_least: 5000}
   # Reviewed 2026-08-27: skk_china_ipv6 grew from 1,235 to 3,429 rules.
   max_growth_ratio: 0.55
   # Reviewed 2026-08-28: geoip_cn grew from 5,384 to 9,651 rules; keep the
