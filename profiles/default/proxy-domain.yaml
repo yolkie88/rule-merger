@@ -93,6 +93,7 @@ payload:
 - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 - DOMAIN,production-openaicom-storage.azureedge.net
 - DOMAIN,servd-anthropic-website.b-cdn.net
+- DOMAIN,stitch.googleapis.com
 - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 - DOMAIN-SUFFIX,agentclientprotocol.com
@@ -240,6 +241,7 @@ payload:
 - DOMAIN-SUFFIX,qwenlm.ai
 - DOMAIN-SUFFIX,searchgpt.com
 - DOMAIN-SUFFIX,spicywriter.com
+- DOMAIN-SUFFIX,stitch.google.com
 - DOMAIN-SUFFIX,stitch.withgoogle.com
 - DOMAIN-SUFFIX,suno.ai
 - DOMAIN-SUFFIX,suno.com
@@ -369,6 +371,7 @@ payload:
 - DOMAIN-SUFFIX,hayabusa.io
 - DOMAIN-SUFFIX,hboasia.com
 - DOMAIN-SUFFIX,ipstatp.com
+- DOMAIN-SUFFIX,isnssdk.com
 - DOMAIN-SUFFIX,kktv.com.tw
 - DOMAIN-SUFFIX,mangafox.me
 - DOMAIN-SUFFIX,netflix.com
@@ -592,7 +595,9 @@ payload:
 - DOMAIN-SUFFIX,byteglb.com
 - DOMAIN-SUFFIX,byteoversea.net
 - DOMAIN-SUFFIX,capcut.com
+- DOMAIN-SUFFIX,capcutapi.com
 - DOMAIN-SUFFIX,capcutcdn-us.com
+- DOMAIN-SUFFIX,capcutstatic.com
 - DOMAIN-SUFFIX,ibyteimg.com
 - DOMAIN-SUFFIX,tiktok-minis.com
 - DOMAIN-SUFFIX,tiktok-row.net
