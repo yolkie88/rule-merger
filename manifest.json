@@ -245,27 +245,27 @@
       },
       "categories/cn-ip.json": {
         "baseline": 5794,
-        "current": 5794,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 6061,
+        "delta": 267,
+        "ratio": 0.046082153952364514
       },
       "categories/cn-ip.mrs": {
         "baseline": 5794,
-        "current": 5794,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 6061,
+        "delta": 267,
+        "ratio": 0.046082153952364514
       },
       "categories/cn-ip.srs": {
         "baseline": 5794,
-        "current": 5794,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 6061,
+        "delta": 267,
+        "ratio": 0.046082153952364514
       },
       "categories/cn-ip.yaml": {
         "baseline": 5794,
-        "current": 5794,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 6061,
+        "delta": 267,
+        "ratio": 0.046082153952364514
       },
       "categories/direct-domain.json": {
         "baseline": 218,
@@ -532,28 +532,28 @@
         "ratio": 0.0
       },
       "categories/reject-domain.json": {
-        "baseline": 139825,
-        "current": 139902,
-        "delta": 77,
-        "ratio": 0.0005506883604505632
+        "baseline": 139902,
+        "current": 140238,
+        "delta": 336,
+        "ratio": 0.0024016811768237767
       },
       "categories/reject-domain.mrs": {
-        "baseline": 139825,
-        "current": 139902,
-        "delta": 77,
-        "ratio": 0.0005506883604505632
+        "baseline": 139902,
+        "current": 140238,
+        "delta": 336,
+        "ratio": 0.0024016811768237767
       },
       "categories/reject-domain.srs": {
-        "baseline": 139825,
-        "current": 139902,
-        "delta": 77,
-        "ratio": 0.0005506883604505632
+        "baseline": 139902,
+        "current": 140238,
+        "delta": 336,
+        "ratio": 0.0024016811768237767
       },
       "categories/reject-domain.yaml": {
-        "baseline": 139825,
-        "current": 139902,
-        "delta": 77,
-        "ratio": 0.0005506883604505632
+        "baseline": 139902,
+        "current": 140238,
+        "delta": 336,
+        "ratio": 0.0024016811768237767
       },
       "categories/reject-ip.json": {
         "baseline": 765,
@@ -701,51 +701,51 @@
       },
       "profiles/default/direct-domain.json": {
         "baseline": 7985,
-        "current": 7985,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 7986,
+        "delta": 1,
+        "ratio": 0.00012523481527864746
       },
       "profiles/default/direct-domain.mrs": {
         "baseline": 7931,
-        "current": 7985,
-        "delta": 54,
-        "ratio": 0.006808725255327197
+        "current": 7986,
+        "delta": 55,
+        "ratio": 0.006934812760055479
       },
       "profiles/default/direct-domain.srs": {
         "baseline": 7985,
-        "current": 7985,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 7986,
+        "delta": 1,
+        "ratio": 0.00012523481527864746
       },
       "profiles/default/direct-domain.yaml": {
         "baseline": 7985,
-        "current": 7985,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 7986,
+        "delta": 1,
+        "ratio": 0.00012523481527864746
       },
       "profiles/default/direct-ip.json": {
         "baseline": 5822,
-        "current": 5822,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 6089,
+        "delta": 267,
+        "ratio": 0.04586052902782549
       },
       "profiles/default/direct-ip.mrs": {
         "baseline": 5822,
-        "current": 5822,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 6089,
+        "delta": 267,
+        "ratio": 0.04586052902782549
       },
       "profiles/default/direct-ip.srs": {
         "baseline": 5822,
-        "current": 5822,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 6089,
+        "delta": 267,
+        "ratio": 0.04586052902782549
       },
       "profiles/default/direct-ip.yaml": {
         "baseline": 5822,
-        "current": 5822,
-        "delta": 0,
-        "ratio": 0.0
+        "current": 6089,
+        "delta": 267,
+        "ratio": 0.04586052902782549
       },
       "profiles/default/override-proxy-domain.json": {
         "baseline": 1,
@@ -772,28 +772,28 @@
         "ratio": 0.0
       },
       "profiles/default/proxy-domain.json": {
-        "baseline": 5796,
-        "current": 5795,
-        "delta": -1,
-        "ratio": -0.0001725327812284334
+        "baseline": 5795,
+        "current": 5796,
+        "delta": 1,
+        "ratio": 0.0001725625539257981
       },
       "profiles/default/proxy-domain.mrs": {
-        "baseline": 5754,
-        "current": 5795,
-        "delta": 41,
-        "ratio": 0.007125477928397636
+        "baseline": 5753,
+        "current": 5796,
+        "delta": 43,
+        "ratio": 0.0074743612028506864
       },
       "profiles/default/proxy-domain.srs": {
-        "baseline": 5796,
-        "current": 5795,
-        "delta": -1,
-        "ratio": -0.0001725327812284334
+        "baseline": 5795,
+        "current": 5796,
+        "delta": 1,
+        "ratio": 0.0001725625539257981
       },
       "profiles/default/proxy-domain.yaml": {
-        "baseline": 5796,
-        "current": 5795,
-        "delta": -1,
-        "ratio": -0.0001725327812284334
+        "baseline": 5795,
+        "current": 5796,
+        "delta": 1,
+        "ratio": 0.0001725625539257981
       },
       "profiles/default/proxy-ip.json": {
         "baseline": 32,
@@ -820,28 +820,28 @@
         "ratio": 0.0
       },
       "profiles/default/reject-domain.json": {
-        "baseline": 139825,
-        "current": 139902,
-        "delta": 77,
-        "ratio": 0.0005506883604505632
+        "baseline": 139902,
+        "current": 140238,
+        "delta": 336,
+        "ratio": 0.0024016811768237767
       },
       "profiles/default/reject-domain.mrs": {
-        "baseline": 139825,
-        "current": 139902,
-        "delta": 77,
-        "ratio": 0.0005506883604505632
+        "baseline": 139902,
+        "current": 140238,
+        "delta": 336,
+        "ratio": 0.0024016811768237767
       },
       "profiles/default/reject-domain.srs": {
-        "baseline": 139825,
-        "current": 139902,
-        "delta": 77,
-        "ratio": 0.0005506883604505632
+        "baseline": 139902,
+        "current": 140238,
+        "delta": 336,
+        "ratio": 0.0024016811768237767
       },
       "profiles/default/reject-domain.yaml": {
-        "baseline": 139825,
-        "current": 139902,
-        "delta": 77,
-        "ratio": 0.0005506883604505632
+        "baseline": 139902,
+        "current": 140238,
+        "delta": 336,
+        "ratio": 0.0024016811768237767
       },
       "profiles/default/reject-ip.json": {
         "baseline": 765,
@@ -967,13 +967,13 @@
       }
     },
     "cn-ip": {
-      "duplicates": 4778,
+      "duplicates": 4771,
       "family": "ipcidr",
-      "rules": 5794,
+      "rules": 6061,
       "sources": {
         "geoip_cn": 5407,
         "skk_china_ip": 3859,
-        "skk_china_ipv6": 1304,
+        "skk_china_ipv6": 1564,
         "skk_domestic_ip": 2
       }
     },
@@ -1071,9 +1071,9 @@
     "reject-domain": {
       "duplicates": 0,
       "family": "domain",
-      "rules": 139902,
+      "rules": 140238,
       "sources": {
-        "xndeye_reject": 139902
+        "xndeye_reject": 140238
       }
     },
     "reject-ip": {
@@ -20937,7 +20937,7 @@
             "rule": "domain_suffix:d1gpi088t70qaf.cloudfront.net"
           }
         ],
-        "total": 3157
+        "total": 3159
       },
       "reject-domain:cn-domain": {
         "items": [
@@ -21742,7 +21742,7 @@
             "rule": "domain_suffix:ssp.qq.com"
           }
         ],
-        "total": 3426
+        "total": 3429
       },
       "reject-domain:direct-domain": {
         "items": [
@@ -23501,7 +23501,7 @@
             "rule": "domain_suffix:analytics.pinterest.com"
           }
         ],
-        "total": 1466
+        "total": 1467
       },
       "reject-domain:global-domain": {
         "items": [
@@ -24306,7 +24306,7 @@
             "rule": "domain_suffix:d1betjlqogdr97.cloudfront.net"
           }
         ],
-        "total": 4007
+        "total": 4013
       },
       "reject-domain:google-cn-domain": {
         "items": [
@@ -25849,7 +25849,7 @@
             "rule": "domain_suffix:widget-api.dmm.co.jp"
           }
         ],
-        "total": 371
+        "total": 373
       },
       "reject-domain:telegram-domain": {
         "items": [
@@ -37376,14 +37376,6 @@
             "other": "domain_suffix:360.cn",
             "relation": "parent-child",
             "right": "direct",
-            "rule": "domain_suffix:hao.360.cn"
-          },
-          {
-            "authorized": false,
-            "left": "reject",
-            "other": "domain_suffix:360.cn",
-            "relation": "parent-child",
-            "right": "direct",
             "rule": "domain_suffix:lianmeng.360.cn"
           },
           {
@@ -40381,6 +40373,14 @@
           {
             "authorized": false,
             "left": "reject",
+            "other": "domain_suffix:cloudflareanycast.net",
+            "relation": "parent-child",
+            "right": "direct",
+            "rule": "domain_suffix:sgtm.payoneer.com.cn.cdn.cloudflareanycast.net"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
             "other": "domain_suffix:cmbchina.com",
             "relation": "parent-child",
             "right": "direct",
@@ -40889,6 +40889,14 @@
             "relation": "parent-child",
             "right": "direct",
             "rule": "domain_suffix:ad1.beareyes.com.cn"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:com.cn",
+            "relation": "parent-child",
+            "right": "direct",
+            "rule": "domain_suffix:ad.eepw.com.cn"
           },
           {
             "authorized": false,
@@ -41817,6 +41825,14 @@
             "relation": "parent-child",
             "right": "direct",
             "rule": "domain_suffix:tingmin.com.cn"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:com.cn",
+            "relation": "parent-child",
+            "right": "direct",
+            "rule": "domain_suffix:top-feishu.com.cn"
           },
           {
             "authorized": false,
@@ -45629,6 +45645,14 @@
           {
             "authorized": false,
             "left": "reject",
+            "other": "domain_suffix:leyuansu.com",
+            "relation": "parent-child",
+            "right": "direct",
+            "rule": "domain_suffix:etlog.leyuansu.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
             "other": "domain_suffix:lianjia.com",
             "relation": "parent-child",
             "right": "direct",
@@ -47745,6 +47769,14 @@
             "relation": "parent-child",
             "right": "direct",
             "rule": "domain_suffix:sigma-agentlog-mumusdk.proxima.nie.netease.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:netease.com",
+            "relation": "parent-child",
+            "right": "direct",
+            "rule": "domain_suffix:httpdns.nie.netease.com"
           },
           {
             "authorized": false,
@@ -59421,6 +59453,94 @@
           {
             "authorized": false,
             "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:dm.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:h5.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:hotapi-va.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:i.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:i16-tb.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:ichannel.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:imapi-sg.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:open.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:pangolin16.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:tnc16-alisg.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:tnc16-useast1a.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
             "other": "domain_suffix:amazonaws.com",
             "relation": "parent-child",
             "right": "proxy",
@@ -61904,6 +62024,14 @@
             "other": "domain_suffix:amazonaws.com",
             "relation": "parent-child",
             "right": "proxy",
+            "rule": "domain_suffix:lba-matomo-gadatatracking-new-1565021.ap-northeast-1.elb.amazonaws.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:amazonaws.com",
+            "relation": "parent-child",
+            "right": "proxy",
             "rule": "domain_suffix:prod-databridge-external-alb-1023055160.ap-northeast-1.elb.amazonaws.com"
           },
           {
@@ -64208,6 +64336,14 @@
             "other": "domain_suffix:amazonaws.com",
             "relation": "parent-child",
             "right": "proxy",
+            "rule": "domain_suffix:umami-web-alb-1161215460.us-east-2.elb.amazonaws.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:amazonaws.com",
+            "relation": "parent-child",
+            "right": "proxy",
             "rule": "domain_suffix:vehlo-analytics-708071331.us-east-2.elb.amazonaws.com"
           },
           {
@@ -64400,6 +64536,14 @@
             "other": "domain_suffix:amazonaws.com",
             "relation": "parent-child",
             "right": "proxy",
+            "rule": "domain_suffix:matomo-applicationloadbalancer-493426105.us-west-2.elb.amazonaws.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:amazonaws.com",
+            "relation": "parent-child",
+            "right": "proxy",
             "rule": "domain_suffix:matomo-lb-1084211074.us-west-2.elb.amazonaws.com"
           },
           {
@@ -64417,14 +64561,6 @@
             "relation": "parent-child",
             "right": "proxy",
             "rule": "domain_suffix:p-dany-analytics-1643478883.us-west-2.elb.amazonaws.com"
-          },
-          {
-            "authorized": false,
-            "left": "reject",
-            "other": "domain_suffix:amazonaws.com",
-            "relation": "parent-child",
-            "right": "proxy",
-            "rule": "domain_suffix:paypal-teechip-takeover-289112641.us-west-2.elb.amazonaws.com"
           },
           {
             "authorized": false,
@@ -69272,6 +69408,14 @@
             "other": "domain_suffix:cloudfront.net",
             "relation": "parent-child",
             "right": "proxy",
+            "rule": "domain_suffix:d1a6a9r46cnyll.cloudfront.net"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:cloudfront.net",
+            "relation": "parent-child",
+            "right": "proxy",
             "rule": "domain_suffix:d1aa9f6zukqylf.cloudfront.net"
           },
           {
@@ -72833,6 +72977,14 @@
             "relation": "parent-child",
             "right": "proxy",
             "rule": "domain_suffix:d2q7jbv4xtaizs.cloudfront.net"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:cloudfront.net",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:d2q7q67367cbre.cloudfront.net"
           },
           {
             "authorized": false,
@@ -78864,6 +79016,14 @@
             "other": "domain_suffix:eu.org",
             "relation": "parent-child",
             "right": "proxy",
+            "rule": "domain_suffix:reports.exodus-privacy.eu.org"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:eu.org",
+            "relation": "parent-child",
+            "right": "proxy",
             "rule": "domain_suffix:analytics.jagoredesign.eu.org"
           },
           {
@@ -81001,6 +81161,38 @@
             "relation": "parent-child",
             "right": "proxy",
             "rule": "domain_suffix:ibd-as-api.iq.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:irna.ir",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:ads.irna.ir"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:log.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:log-mva.isnssdk.com"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:isnssdk.com",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:mon.isnssdk.com"
           },
           {
             "authorized": false,
@@ -83152,14 +83344,6 @@
             "other": "domain_suffix:pages.dev",
             "relation": "parent-child",
             "right": "proxy",
-            "rule": "domain_suffix:75nf-u5gn-4wz2eo-yxfrh-8qjz.pages.dev"
-          },
-          {
-            "authorized": false,
-            "left": "reject",
-            "other": "domain_suffix:pages.dev",
-            "relation": "parent-child",
-            "right": "proxy",
             "rule": "domain_suffix:95dm-5yn-bm6a-5bmc1-d0qto.pages.dev"
           },
           {
@@ -83409,6 +83593,14 @@
             "relation": "parent-child",
             "right": "proxy",
             "rule": "domain_suffix:sadasdaapppp.pages.dev"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:pages.dev",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:saude-transparente-track.pages.dev"
           },
           {
             "authorized": false,
@@ -88217,6 +88409,14 @@
             "relation": "parent-child",
             "right": "proxy",
             "rule": "domain_suffix:player-analytics-ingest-api-760490581852.us-central1.run.app"
+          },
+          {
+            "authorized": false,
+            "left": "reject",
+            "other": "domain_suffix:run.app",
+            "relation": "parent-child",
+            "right": "proxy",
+            "rule": "domain_suffix:revi-collector-229650557978.us-central1.run.app"
           },
           {
             "authorized": false,
@@ -95175,14 +95375,6 @@
           {
             "authorized": true,
             "left": "reject",
-            "other": "domain_suffix:bengbeng.com",
-            "relation": "exact",
-            "right": "direct",
-            "rule": "domain_suffix:bengbeng.com"
-          },
-          {
-            "authorized": true,
-            "left": "reject",
             "other": "domain_suffix:biddingx.com",
             "relation": "exact",
             "right": "direct",
@@ -96599,14 +96791,6 @@
           {
             "authorized": true,
             "left": "reject",
-            "other": "domain_suffix:isnssdk.com",
-            "relation": "exact",
-            "right": "proxy",
-            "rule": "domain_suffix:isnssdk.com"
-          },
-          {
-            "authorized": true,
-            "left": "reject",
             "other": "domain_suffix:ktzhk.com",
             "relation": "exact",
             "right": "proxy",
@@ -96741,7 +96925,7 @@
             "rule": "domain_suffix:wo.tc"
           }
         ],
-        "total": 8192
+        "total": 8217
       },
       "ipcidr": {
         "ordered_containment": [
@@ -99810,32 +99994,32 @@
       "sha256": "31909186392a39de5874ca3c9f196de1ae05ff53048b6f28db0799a7599fb6ed"
     },
     "categories/cn-ip.json": {
-      "bytes": 156798,
+      "bytes": 163740,
       "family": "ipcidr",
       "format": "json",
-      "rules": 5794,
-      "sha256": "f43b2c35a0f0351cd6944c1d5b7348a6f4dc1a360fc8eda00ce993e7c5b7272d"
+      "rules": 6061,
+      "sha256": "0255bc6d1e1e51a0189299133e6df884f522407c84ec6b7d57a9bde8a5f3b4d5"
     },
     "categories/cn-ip.mrs": {
-      "bytes": 25207,
+      "bytes": 25205,
       "family": "ipcidr",
       "format": "mrs",
-      "rules": 5794,
-      "sha256": "3ca1f384508fd26082cf52a00c33d6f00c0c9ea8622d7cc88b533ecd0b8d781a"
+      "rules": 6061,
+      "sha256": "a631eedea9c356ac32a53c5bbfe4d12362e01d559fc03b90617519cc5850175f"
     },
     "categories/cn-ip.srs": {
       "bytes": 20428,
       "family": "ipcidr",
       "format": "srs",
-      "rules": 5794,
+      "rules": 6061,
       "sha256": "3ca7d5bedb4d64921dd49690c5fe22dc7c3272495adc82c2c8d7f6fdca9945fb"
     },
     "categories/cn-ip.yaml": {
-      "bytes": 152243,
+      "bytes": 159185,
       "family": "ipcidr",
       "format": "yaml",
-      "rules": 5794,
-      "sha256": "b4157ba4e3ba3d7bf7134669bcea46729e6bf6b282063fdd96eb813588bd9e4f"
+      "rules": 6061,
+      "sha256": "cfec1b7ca17be9bed2c5de93c8e5137702a65dd8a447359ce23e1783b2327931"
     },
     "categories/direct-domain.json": {
       "bytes": 5493,
@@ -100159,32 +100343,32 @@
       "sha256": "42f8635262080336d889294b6e0a4515852109a34e8e7aea3774aeaf809ca8ec"
     },
     "categories/reject-domain.json": {
-      "bytes": 4425634,
+      "bytes": 4439421,
       "family": "domain",
       "format": "json",
-      "rules": 139902,
-      "sha256": "85919526c21a6c7a3f31b73b0b5cba775d3ec9ab192aad7851bd8f9f38b18f85"
+      "rules": 140238,
+      "sha256": "9c045e6621a37eb7bed4fdb5197b400a45a4d36f6147b573541565ed44446cf6"
     },
     "categories/reject-domain.mrs": {
-      "bytes": 1233925,
+      "bytes": 1236395,
       "family": "domain",
       "format": "mrs",
-      "rules": 139902,
-      "sha256": "695b44727f4841502962608eac681e812a975e7356a989943f1dbc3fb5f490d9"
+      "rules": 140238,
+      "sha256": "f29dfc840ff67d66c3e2557ad27ce8771da70ba29e6c05c0df229ae92f2e8f8c"
     },
     "categories/reject-domain.srs": {
-      "bytes": 1106395,
+      "bytes": 1108792,
       "family": "domain",
       "format": "srs",
-      "rules": 139902,
-      "sha256": "9edaacc62167d2801b184d3d75cf34cbfaa84ed363720e29c4cde5f7f0948885"
+      "rules": 140238,
+      "sha256": "71d3ae06d4acbbb601721db019ac7c0ae832a18a7e4244685f96c34905c46267"
     },
     "categories/reject-domain.yaml": {
-      "bytes": 5125072,
+      "bytes": 5140539,
       "family": "domain",
       "format": "yaml",
-      "rules": 139902,
-      "sha256": "a633ecd8da307de74b6f75b68dd4eebfc07a5903dc034049f012649bf0f56344"
+      "rules": 140238,
+      "sha256": "d4486800e94d252cef9da86c74bea9dfd000b105048181fa0c15560a40e38b40"
     },
     "categories/reject-ip.json": {
       "bytes": 21732,
@@ -100368,14 +100552,14 @@
       "sha256": "363afcda681d6a8dc18ebc5268d96ef66ec722862b2941c23f052b29f83001a6"
     },
     "profiles/default/direct-domain.json": {
-      "bytes": 201682,
+      "bytes": 201706,
       "family": "domain",
       "format": "json",
-      "rules": 7985,
-      "sha256": "7f7120b609978d6c86c09d4f70ed5deca4d6f41314132d1de6962531478b321c"
+      "rules": 7986,
+      "sha256": "148d104f6114a495070051560378a85437469ab0f341d450ad2788d3403a9d82"
     },
     "profiles/default/direct-domain.mrs": {
-      "bytes": 51725,
+      "bytes": 51917,
       "family": "domain",
       "format": "mrs",
       "omitted_kinds": [
@@ -100383,50 +100567,50 @@
         "domain_wildcard",
         "process_name"
       ],
-      "rules": 7931,
-      "sha256": "2864a355ef5d954b09cdd25ec050bd8294295231e46b43ca92a1fa704fbdd81a"
+      "rules": 7932,
+      "sha256": "4d1830bc6002d19955d3a9f19923f42f5921c2cb7633674fc403113a630c15ae"
     },
     "profiles/default/direct-domain.srs": {
-      "bytes": 44263,
+      "bytes": 44298,
       "family": "domain",
       "format": "srs",
-      "rules": 7985,
-      "sha256": "cd3cc39b8700e68120b4a3ecfdb3776c6bc42b03903695b0ef5515b242ec6131"
+      "rules": 7986,
+      "sha256": "13c75e468b325feb35ba94ec9010f30e38ea2355bbbe4e5a9f55c82d2d1638a8"
     },
     "profiles/default/direct-domain.yaml": {
-      "bytes": 237182,
+      "bytes": 237211,
       "family": "domain",
       "format": "yaml",
-      "rules": 7985,
-      "sha256": "0d1395d1f50543aad432798354a4ccf58d4ed48e1ef5511f3da03af0f88132bb"
+      "rules": 7986,
+      "sha256": "79d9e18bbd6d18166eaa4edd0292c59baae26b30ea6ab29b2cd0e48711c8a38e"
     },
     "profiles/default/direct-ip.json": {
-      "bytes": 157461,
+      "bytes": 164403,
       "family": "ipcidr",
       "format": "json",
-      "rules": 5822,
-      "sha256": "348f82be386782c360e56970b270b8e922fefe0abf0f82eed53dbe087e991f85"
+      "rules": 6089,
+      "sha256": "dff4f1437ad6a81b29a2cd13c91b7e4512f928004a62c365495eab45558b4cd1"
     },
     "profiles/default/direct-ip.mrs": {
       "bytes": 25373,
       "family": "ipcidr",
       "format": "mrs",
-      "rules": 5822,
-      "sha256": "07ffadc9946e98cadeb222fb83a0c243e19d9e75f0d1c3a9fe5f4f35099c7d1b"
+      "rules": 6089,
+      "sha256": "6793f7a4c6d46cf174e322dcf1b097d92c23b63fd4b8a4746210c8a968da9fc6"
     },
     "profiles/default/direct-ip.srs": {
       "bytes": 20586,
       "family": "ipcidr",
       "format": "srs",
-      "rules": 5822,
+      "rules": 6089,
       "sha256": "4463b9331d64395a20aff10e688d98a7bfdd092f95ff0ab4b7c39cf5df04b9f2"
     },
     "profiles/default/direct-ip.yaml": {
-      "bytes": 152890,
+      "bytes": 159832,
       "family": "ipcidr",
       "format": "yaml",
-      "rules": 5822,
-      "sha256": "cd925ead686da5b527e7e6e3f673e7e6869467d2d1886f767723ad7e8e82a616"
+      "rules": 6089,
+      "sha256": "fb08b9418a69f45e111052defe7545260402c31dfab8a0c3f62ca22737dc6642"
     },
     "profiles/default/override-proxy-domain.json": {
       "bytes": 121,
@@ -100457,36 +100641,36 @@
       "sha256": "41138249eed7ffb4863d309d28eb0df9e81924d6acbcc9a53d54bce6fbc1ee57"
     },
     "profiles/default/proxy-domain.json": {
-      "bytes": 142775,
+      "bytes": 142798,
       "family": "domain",
       "format": "json",
-      "rules": 5795,
-      "sha256": "e1f5984ad9509bca4026e65e91e44d576670fea6d0b93440f9f44e1f5dca831f"
+      "rules": 5796,
+      "sha256": "c23e60e99efc3cf196e07dffca1fb3a1d1b46133ab53b47d9aef391e01e5526c"
     },
     "profiles/default/proxy-domain.mrs": {
-      "bytes": 44157,
+      "bytes": 44131,
       "family": "domain",
       "format": "mrs",
       "omitted_kinds": [
         "domain_keyword",
         "process_name"
       ],
-      "rules": 5753,
-      "sha256": "8d5e0e782d32e7b1c8f19e3932569d4051811d119c266790eed66c84e28883bd"
+      "rules": 5754,
+      "sha256": "02e0c1598e2519ba7c788f48e803b29ddcfda368372c36b65894495165effc11"
     },
     "profiles/default/proxy-domain.srs": {
-      "bytes": 37175,
+      "bytes": 37133,
       "family": "domain",
       "format": "srs",
-      "rules": 5795,
-      "sha256": "4ad1d9e1318c113f4a82b5e72472609c416f0e1abb5b2ca2b12f3ee7e5ad5d9b"
+      "rules": 5796,
+      "sha256": "7a178cbc4487e5567c9544aed8cde47c64eb282c2fc7776eb4feec54dbd99b0c"
     },
     "profiles/default/proxy-domain.yaml": {
-      "bytes": 170556,
+      "bytes": 170584,
       "family": "domain",
       "format": "yaml",
-      "rules": 5795,
-      "sha256": "e645cd678c2c5e90ac7c2a760d4f20aed54fe6317dd07ff94b6ff71f327a669d"
+      "rules": 5796,
+      "sha256": "fceeaa250eca3a24ae12824d75fe5634dbe63b1d5265f9aa9c0f25923a6b4358"
     },
     "profiles/default/proxy-ip.json": {
       "bytes": 933,
@@ -100517,32 +100701,32 @@
       "sha256": "34596c4faec23057d6bf1c535a232ef92f37eff55fe42e0b81bff2dbc600f7c8"
     },
     "profiles/default/reject-domain.json": {
-      "bytes": 4425634,
+      "bytes": 4439421,
       "family": "domain",
       "format": "json",
-      "rules": 139902,
-      "sha256": "85919526c21a6c7a3f31b73b0b5cba775d3ec9ab192aad7851bd8f9f38b18f85"
+      "rules": 140238,
+      "sha256": "9c045e6621a37eb7bed4fdb5197b400a45a4d36f6147b573541565ed44446cf6"
     },
     "profiles/default/reject-domain.mrs": {
-      "bytes": 1233925,
+      "bytes": 1236395,
       "family": "domain",
       "format": "mrs",
-      "rules": 139902,
-      "sha256": "695b44727f4841502962608eac681e812a975e7356a989943f1dbc3fb5f490d9"
+      "rules": 140238,
+      "sha256": "f29dfc840ff67d66c3e2557ad27ce8771da70ba29e6c05c0df229ae92f2e8f8c"
     },
     "profiles/default/reject-domain.srs": {
-      "bytes": 1106395,
+      "bytes": 1108792,
       "family": "domain",
       "format": "srs",
-      "rules": 139902,
-      "sha256": "9edaacc62167d2801b184d3d75cf34cbfaa84ed363720e29c4cde5f7f0948885"
+      "rules": 140238,
+      "sha256": "71d3ae06d4acbbb601721db019ac7c0ae832a18a7e4244685f96c34905c46267"
     },
     "profiles/default/reject-domain.yaml": {
-      "bytes": 5125072,
+      "bytes": 5140539,
       "family": "domain",
       "format": "yaml",
-      "rules": 139902,
-      "sha256": "a633ecd8da307de74b6f75b68dd4eebfc07a5903dc034049f012649bf0f56344"
+      "rules": 140238,
+      "sha256": "d4486800e94d252cef9da86c74bea9dfd000b105048181fa0c15560a40e38b40"
     },
     "profiles/default/reject-ip.json": {
       "bytes": 21732,
@@ -101036,15 +101220,15 @@
     "skk_china_ipv6": {
       "attempts": 1,
       "behavior": "ipcidr",
-      "bytes": 23603,
-      "etag": "W/\"0b75d65d4a83f2105fa57973645c1f15\"",
+      "bytes": 27503,
+      "etag": "W/\"5a3b6181790bab5ff900331fde1f43a6\"",
       "format": "text",
       "last_modified": null,
       "path": null,
       "redistributable": true,
       "required": true,
-      "rules": 1304,
-      "sha256": "27092c4702b0ef13e5d46ecbec95134da903d4bb1f074d5b9479b69b36e03eb8",
+      "rules": 1564,
+      "sha256": "727f328576c251e9e2351cb92a380e325baf60fa4cbe3d7351bd5752cd888cff",
       "status": "ok",
       "type": "http",
       "url": "https://ruleset.skk.moe/Clash/ip/china_ip_ipv6.txt"
@@ -101276,15 +101460,15 @@
     "xndeye_reject": {
       "attempts": 1,
       "behavior": "domain",
-      "bytes": 4006085,
-      "etag": "W/\"c5666e8e997acfe4f8c6fd1e2849cbad992a542665cafa5c3b5b8da48f432040\"",
+      "bytes": 4018864,
+      "etag": "W/\"ba139076f944fa051694d8cb70c04b46d010f971da3b33d12cf9e4f3aa7e3582\"",
       "format": "yaml",
       "last_modified": null,
       "path": null,
       "redistributable": true,
       "required": true,
-      "rules": 139902,
-      "sha256": "c6f5b82d83dca076726b1ee8f5afb53784b790c333cc451bc13866083449311e",
+      "rules": 140238,
+      "sha256": "af2256d80dcd8f3f03b8ca5eab6ba72a52e9c7facde03ab8015368c90d3be58c",
       "status": "ok",
       "type": "http",
       "url": "https://raw.githubusercontent.com/xndeye/adblock_list/refs/heads/release/clash.yaml"
